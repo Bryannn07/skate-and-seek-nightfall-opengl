@@ -1,0 +1,18 @@
+# Compiled binaries & object files
+bin/
+obj/
+*.exe
+*.dll
+*.o
+*.a
+
+# Code::Blocks IDE temporary files
+*.depend
+*.layout
+
+# OS & Editor junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
